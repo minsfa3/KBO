@@ -1,0 +1,38 @@
+:root {
+  color: #172033;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #eef3fb;
+}
+
+body { margin: 0; }
+
+button, table { font: inherit; }
+
+.page-shell { max-width: 1180px; margin: 0 auto; padding: 40px 24px; }
+.hero-card, .table-card, .detail-panel { background: #fff; border: 1px solid #dbe5f3; border-radius: 24px; box-shadow: 0 16px 40px rgba(32, 53, 90, 0.08); }
+.hero-card { padding: 32px; margin-bottom: 22px; }
+.eyebrow { color: #1d63d8; font-weight: 700; margin: 0 0 8px; }
+h1 { font-size: clamp(2rem, 4vw, 3.5rem); margin: 0 0 12px; }
+.tabs { display: flex; gap: 12px; margin-bottom: 22px; flex-wrap: wrap; }
+.tab { border: 0; border-radius: 999px; background: #dfe9f8; color: #31415f; cursor: pointer; padding: 12px 20px; font-weight: 700; }
+.tab.active { background: #1d63d8; color: #fff; }
+.loading { padding: 24px; }
+.content-grid { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 22px; align-items: start; }
+.table-card, .detail-panel { padding: 24px; overflow-x: auto; }
+.full-width { width: auto; }
+table { width: 100%; border-collapse: collapse; min-width: 680px; }
+th, td { padding: 14px 12px; border-bottom: 1px solid #e7edf6; text-align: left; white-space: nowrap; }
+th { color: #5f6f89; font-size: 0.9rem; }
+tbody tr { transition: background-color 0.15s ease, transform 0.15s ease; }
+tbody tr[tabindex] { cursor: pointer; }
+tbody tr[tabindex]:hover, tbody tr[tabindex]:focus, tbody tr.selected { background: #eef5ff; outline: none; }
+.detail-panel h3 { font-size: 1.6rem; margin: 8px 0 20px; }
+.next-game { background: #f4f7fc; border-radius: 18px; padding: 18px; margin-bottom: 24px; }
+.next-game span { color: #607087; display: block; font-size: 0.9rem; margin-bottom: 8px; }
+.next-game strong { display: block; }
+.recent-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.recent-list li { display: grid; grid-template-columns: 90px 34px 1fr; gap: 10px; align-items: center; background: #fbfcff; border: 1px solid #e7edf6; border-radius: 14px; padding: 10px 12px; }
+
+@media (max-width: 900px) {
+  .content-grid { grid-template-columns: 1fr; }
+}
